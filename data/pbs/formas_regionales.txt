@@ -1,0 +1,33 @@
+# Formas Regionales Oscuras de Veridia
+# Format: FormID,OriginalName,OriginalType,VeridiaType,EvolutionMethod,SpecialMove
+
+FR01,Ninetales,Fuego,Fuego/Oscuro,Piedra Noche + Bosque Espina + Noche,Llama del Perdón
+FR02,Arcanine,Fuego,Fuego/Oscuro,Exponer Growlithe al clima Velo Abisal,Llama del Perdón
+FR03,Rapidash,Fuego,Fuego/Oscuro,Nivel 40 + Amistad < 100 + Praderas Sombrías,Llama del Perdón
+FR04,Volcarona,Bicho/Fuego,Bicho/Oscuro,Exponer Larvesta a Oscuridad Profunda,Llama del Perdón
+FR05,Gyarados,Agua/Volador,Agua/Oscuro,Nivel 20 + Lago Subterráneo,Marea Celestial
+FR06,Lapras,Agua/Hielo,Agua/Oscuro,Forma base (Costa de Aldea Ocrida),Marea Celestial
+FR07,Milotic,Agua,Agua/Oscuro,Prisma de Sombras en Feebas,Marea Celestial
+FR08,Sharpedo,Agua/Siniestro,Agua/Oscuro,Nivel 30 + Fosa Abisal,Marea Celestial
+FR09,Roserade,Planta/Veneno,Planta/Oscuro,Piedra Noche + Jardín Mansión Aband.,Raíz de la Verdad
+FR10,Vileplume,Planta/Veneno,Planta/Oscuro,Flor del Lamento (Aldea Ocrida),Raíz de la Verdad
+FR11,Trevenant,Planta/Fantasma,Planta/Oscuro,Intercambio + Fragmento de Raíz Muerta,Raíz de la Verdad
+FR12,Ampharos,Eléctrico,Eléctrico/Oscuro,Nivel 30 + Faro de Villa Alba + Noche,Relámpago del Alba
+FR13,Luxray,Eléctrico,Eléctrico/Oscuro,Nivel 30 + Cuevas del Eco,Relámpago del Alba
+FR14,Magnezone,Eléctrico/Acero,Eléctrico/Oscuro,Campo magnético Cueva del Origen,Relámpago del Alba
+FR15,Crobat,Veneno/Volador,Veneno/Oscuro,Amistad > 220 + 3 pruebas completadas,Niebla del Olvido
+FR16,Toxicroak,Veneno/Lucha,Veneno/Oscuro,Nivel 37 + Pantano Aldea Ocrida,Niebla del Olvido
+FR17,Gardevoir,Psíquico/Hada,Psíquico/Oscuro,Velo Abisal o Velo de Silencio,Recuerdo Estelar
+FR18,Metagross,Acero/Psíquico,Acero/Oscuro,Intercambio + Núcleo de Cristal Oscuro,Muro Prisma
+FR19,Reuniclus,Psíquico,Psíquico/Oscuro,Nivel 41 + Mansión Aband.,Recuerdo Estelar
+FR20,Lucario,Lucha/Acero,Lucha/Oscuro,Amistad > 220 + Noche + Tumba de Saga,Puño del Perdón
+FR21,Mienshao,Lucha,Lucha/Oscuro,Nivel 50 + Montañas del Norte,Puño del Perdón
+FR22,Dragonite,Dragón/Volador,Dragón/Oscuro,Nivel 55 + Tormenta + Montañas del Norte,Gravitón
+FR23,Altaria,Dragón/Volador,Dragón/Oscuro,Nivel 35 + Cielos nocturnos Aldea Ocrida,Gravitón
+FR24,Kingdra,Dragón/Agua,Dragón/Oscuro,Intercambio + Escama Abisal,Gravitón
+FR25,Togekiss,Hada/Volador,Oscuro/Volador,Piedra Noche + 5 Marcas de Acreedores,Vínculo Estelar
+FR26,Clefable,Hada,Hada/Oscuro,Piedra Lunar + Cueva del Origen (Santuario),Gracia Matinal
+FR27,Steelix,Acero/Tierra,Acero/Oscuro,Intercambio + Fragmento de Cristal Umbrío,Muro Prisma
+FR28,Scizor,Bicho/Acero,Bicho/Oscuro,Intercambio + Caparazón de Sombra,Danza del Eclipse
+FR29,Porygon-Z,Normal,Normal/Oscuro,Disco Abisal en Porygon2,Vínculo Estelar
+FR30,Spectreon,Normal(Eevee),Oscuro puro,Piedra Noche + Tumba de Saga + 8 Marcas,Vínculo Estelar

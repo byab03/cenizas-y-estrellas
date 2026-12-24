@@ -1,0 +1,11 @@
+# Zonas de Rencor - Spawn rates for Semi-Oscuro Pokémon
+# Format: ZoneID,ZoneName,SpawnRate%
+# Spawn rate: 5% to 12% per GDD
+
+ZR01,Bosque Espina,8
+ZR02,Mansión Abandonada,10
+ZR03,Faro de Villa Alba,8
+ZR04,Mina de Vetro,10
+ZR05,Orfanato Nepente,8
+ZR06,Cueva del Origen,5
+ZR07,Fosa Abisal,12
