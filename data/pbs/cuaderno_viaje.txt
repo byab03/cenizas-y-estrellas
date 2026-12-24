@@ -1,0 +1,30 @@
+# Cuaderno de Viaje - Quest Log, Marcas de Acreedores, Flashbacks
+# Format: EntryID,EntryType,Title,Description,UnlockCondition
+
+# Quest entries
+CUAD01,Quest,El Viaje Comienza,Entrega la carta del Profesor Lucian en Villa Alborada,Hablar con el Profesor en Pueblo Ámbar
+CUAD02,Quest,Primera Prueba - Byron,Derrota a Byron en el Fuerte de Villa Alborada,Completar Ruta 1 y Bosque Espina
+CUAD03,Quest,Segunda Prueba - Lira,Encuentra a Lira en la Gran Biblioteca de Ciudad Leteo,Completar Ruta 2 y 3
+CUAD04,Quest,Tercera Prueba - Mortimer,Investiga la Mansión Abandonada en Aldea Ocrida,Completar Ruta 3 y Aldea Ocrida
+CUAD05,Quest,Cuarta Prueba - Orfeo,Encuentra a Orfeo en el Faro de Villa Alba,Completar Ruta 4 y Villa Alba
+CUAD06,Quest,Quinta Prueba - Coralia,Encuentra a Coralia en el Muelle Viejo de Puerto Argento,Completar Ruta 6 y Puerto Argento
+CUAD07,Quest,Sexta Prueba - Goran,Derrota a Goran en la Mina de Vetro,Completar Ruta 7 y Mina de Vetro
+CUAD08,Quest,Septima Prueba - Marina,Encuentra a Marina en el Orfanato Nepente,Completar Ruta 8 y Ciudad Nepente
+CUAD09,Quest,Octava Prueba - Vesper,Derrota a Vesper en la Meseta del Ocaso,Completar Ruta 9 y Meseta del Ocaso
+CUAD10,Quest,Draugr Rey,Derrota al Draugr Rey en el Sótano de la Liga,Completar las 8 pruebas de Acreedores
+
+# Acreedor marks (progresión narrativa)
+MARCA01,Marca,Byron - El Fuerte,Primera marca del Acreedor Byron,Completar CUAD02
+MARCA02,Marca,Lira - La Biblioteca,Segunda marca del Acreedor Lira,Completar CUAD03
+MARCA03,Marca,Mortimer - La Mansión,Tercera marca del Acreedor Mortimer,Completar CUAD04
+MARCA04,Marca,Orfeo - El Faro,Cuarta marca del Acreedor Orfeo,Completar CUAD05
+MARCA05,Marca,Coralia - El Muelle,Quinta marca del Acreedor Coralia,Completar CUAD06
+MARCA06,Marca,Goran - La Mina,Sexta marca del Acreedor Goran,Completar CUAD07
+MARCA07,Marca,Marina - El Orfanato,Septima marca del Acreedor Marina,Completar CUAD08
+MARCA08,Marca,Vesper - La Meseta,Octava marca del Acreedor Vesper,Completar CUAD09
+
+# Flashbacks (Saga joven)
+FLASH01,Flashback,La Caída de Saga,Recuerdo de la coronación de Saga como Campeona,Completar CUAD01
+FLASH02,Flashback,El Abandono,Recuerdo de Saga dejando a los Acreedores,Completar CUAD05
+FLASH03,Flashback,El Accidente de la Liga,Recuerdo del trágico accidente hace 20 años,Completar CUAD10
+FLASH04,Flashback,La Verdad de Vesper,Recuerdo de la última conversación con Vesper,Completar CUAD09

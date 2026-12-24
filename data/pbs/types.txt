@@ -1,0 +1,5 @@
+1,Luz,Luz,800
+2,Espectral,Espectral,800
+3,Cristal,Cristal,800
+4,Estelar,Estelar,800
+5,Oscuro,Oscuro,800

@@ -1,0 +1,241 @@
+# === 5 TIPOS NUEVOS vs TIPOS OFICIALES ===
+# Luz
+Luz,Normal,1
+Luz,Fuego,1
+Luz,Agua,1
+Luz,Eléctrico,1
+Luz,Planta,0.5
+Luz,Hielo,1
+Luz,Lucha,0.5
+Luz,Veneno,2
+Luz,Tierra,1
+Luz,Volador,1
+Luz,Psíquico,0.5
+Luz,Bicho,1
+Luz,Roca,1
+Luz,Fantasma,2
+Luz,Dragón,2
+Luz,Siniestro,2
+Luz,Acero,0.5
+Luz,Hada,1
+Luz,Cristal,1
+Luz,Oscuro,2
+
+# Espectral
+Espectral,Normal,0.5
+Espectral,Fuego,1
+Espectral,Agua,1
+Espectral,Eléctrico,1
+Espectral,Planta,1
+Espectral,Hielo,1
+Espectral,Lucha,1
+Espectral,Veneno,1
+Espectral,Tierra,1
+Espectral,Volador,1
+Espectral,Psíquico,2
+Espectral,Bicho,1
+Espectral,Roca,1
+Espectral,Fantasma,0.5
+Espectral,Dragón,1
+Espectral,Siniestro,0.5
+Espectral,Acero,0.5
+Espectral,Hada,2
+Espectral,Estelar,0.5
+Espectral,Espectral,2
+
+# Cristal
+Cristal,Normal,1
+Cristal,Fuego,0.5
+Cristal,Agua,2
+Cristal,Eléctrico,1
+Cristal,Planta,1
+Cristal,Hielo,1
+Cristal,Lucha,0.5
+Cristal,Veneno,1
+Cristal,Tierra,1
+Cristal,Volador,2
+Cristal,Psíquico,0.5
+Cristal,Bicho,1
+Cristal,Roca,1
+Cristal,Fantasma,1
+Cristal,Dragón,2
+Cristal,Siniestro,1
+Cristal,Acero,0.5
+Cristal,Hada,1
+Cristal,Luz,2
+Cristal,Oscuro,1
+
+# Estelar
+Estelar,Normal,2
+Estelar,Fuego,1
+Estelar,Agua,1
+Estelar,Eléctrico,1
+Estelar,Planta,1
+Estelar,Hielo,0.5
+Estelar,Lucha,1
+Estelar,Veneno,1
+Estelar,Tierra,1
+Estelar,Volador,0.5
+Estelar,Psíquico,2
+Estelar,Bicho,1
+Estelar,Roca,0.5
+Estelar,Fantasma,2
+Estelar,Dragón,2
+Estelar,Siniestro,0.5
+Estelar,Acero,0.5
+Estelar,Hada,1
+Estelar,Luz,1
+Estelar,Espectral,0.5
+Estelar,Estelar,0.5
+Estelar,Oscuro,0.5
+
+# Oscuro
+Oscuro,Normal,0
+Oscuro,Fuego,1
+Oscuro,Agua,1
+Oscuro,Eléctrico,1
+Oscuro,Planta,1
+Oscuro,Hielo,1
+Oscuro,Lucha,0.5
+Oscuro,Veneno,0.5
+Oscuro,Tierra,1
+Oscuro,Volador,1
+Oscuro,Psíquico,2
+Oscuro,Bicho,1
+Oscuro,Roca,1
+Oscuro,Fantasma,0.5
+Oscuro,Dragón,1
+Oscuro,Siniestro,0.5
+Oscuro,Acero,0.5
+Oscuro,Hada,2
+Oscuro,Luz,2
+Oscuro,Cristal,2
+Oscuro,Estelar,0.5
+Oscuro,Oscuro,0.5
+
+# === TIPOS OFICIALES vs 5 TIPOS NUEVOS ===
+# Normal
+Normal,Luz,1
+Normal,Espectral,0.5
+Normal,Cristal,1
+Normal,Estelar,1
+Normal,Oscuro,0
+
+# Fuego
+Fuego,Luz,1
+Fuego,Espectral,1
+Fuego,Cristal,0.5
+Fuego,Estelar,1
+Fuego,Oscuro,1
+
+# Agua
+Agua,Luz,1
+Agua,Espectral,1
+Agua,Cristal,2
+Agua,Estelar,1
+Agua,Oscuro,1
+
+# Eléctrico
+Eléctrico,Luz,1
+Eléctrico,Espectral,1
+Eléctrico,Cristal,1
+Eléctrico,Estelar,1
+Eléctrico,Oscuro,1
+
+# Planta
+Planta,Luz,2
+Planta,Espectral,1
+Planta,Cristal,1
+Planta,Estelar,1
+Planta,Oscuro,1
+
+# Hielo
+Hielo,Luz,1
+Hielo,Espectral,1
+Hielo,Cristal,1
+Hielo,Estelar,2
+Hielo,Oscuro,1
+
+# Lucha
+Lucha,Luz,0.5
+Lucha,Espectral,1
+Lucha,Cristal,0.5
+Lucha,Estelar,1
+Lucha,Oscuro,2
+
+# Veneno
+Veneno,Luz,2
+Veneno,Espectral,1
+Veneno,Cristal,1
+Veneno,Estelar,1
+Veneno,Oscuro,0.5
+
+# Tierra
+Tierra,Luz,1
+Tierra,Espectral,1
+Tierra,Cristal,2
+Tierra,Estelar,1
+Tierra,Oscuro,1
+
+# Volador
+Volador,Luz,1
+Volador,Espectral,1
+Volador,Cristal,0.5
+Volador,Estelar,0.5
+Volador,Oscuro,1
+
+# Psíquico
+Psíquico,Luz,0.5
+Psíquico,Espectral,0.5
+Psíquico,Cristal,0.5
+Psíquico,Estelar,0.5
+Psíquico,Oscuro,2
+
+# Bicho
+Bicho,Luz,1
+Bicho,Espectral,1
+Bicho,Cristal,1
+Bicho,Estelar,1
+Bicho,Oscuro,1
+
+# Roca
+Roca,Luz,1
+Roca,Espectral,1
+Roca,Cristal,1
+Roca,Estelar,0.5
+Roca,Oscuro,1
+
+# Fantasma
+Fantasma,Luz,0.5
+Fantasma,Espectral,0.5
+Fantasma,Cristal,1
+Fantasma,Estelar,0.5
+Fantasma,Oscuro,0.5
+
+# Dragón
+Dragón,Luz,2
+Dragón,Espectral,1
+Dragón,Cristal,0.5
+Dragón,Estelar,0.5
+Dragón,Oscuro,1
+
+# Siniestro
+Siniestro,Luz,0.5
+Siniestro,Espectral,0.5
+Siniestro,Cristal,1
+Siniestro,Estelar,2
+Siniestro,Oscuro,0.5
+
+# Acero
+Acero,Luz,2
+Acero,Espectral,0.5
+Acero,Cristal,0.5
+Acero,Estelar,0.5
+Acero,Oscuro,0.5
+
+# Hada
+Hada,Luz,1
+Hada,Espectral,2
+Hada,Cristal,1
+Hada,Estelar,1
+Hada,Oscuro,2

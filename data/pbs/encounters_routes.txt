@@ -1,0 +1,56 @@
+# Encuentros PBS - Rutas y Zonas de Veridia
+# Format: ZoneID,ZoneName,Pokemon,LevelMin,LevelMax,Rate%,IsSemiOscuro
+
+# Ruta 1: Senderos de Ámbar (Nv. 2-5)
+RUT01,Ruta 1,Sentret,2,5,40,false
+RUT01,Ruta 1,Hoothoot,3,6,30,false
+RUT01,Ruta 1,Rattata,2,4,20,false
+RUT01,Ruta 1,Sentret_SemiOscuro,3,5,10,true
+
+# Ruta 2: Riberas del Leteo (Nv. 6-10)
+RUT02,Ruta 2,Psyduck,6,10,35,false
+RUT02,Ruta 2,Poliwag,7,11,30,false
+RUT02,Ruta 2,Magikarp,6,9,25,false
+RUT02,Ruta 2,Psyduck_SemiOscuro,8,10,10,true
+
+# Ruta 3: Caminos del Norte (Nv. 12-16)
+RUT03,Ruta 3,Spearow,12,16,35,false
+RUT03,Ruta 3,Mankey,13,17,30,false
+RUT03,Ruta 3,Farfetchd,14,18,25,false
+RUT03,Ruta 3,Spearow_SemiOscuro,15,17,10,true
+
+# Ruta 4: Camino del Faro (Nv. 18-22)
+RUT04,Ruta 4,Meowth,18,22,35,false
+RUT04,Ruta 4,Slowpoke,19,23,30,false
+RUT04,Ruta 4,Drowzee,20,24,25,false
+RUT04,Ruta 4,Slowpoke_SemiOscuro,21,23,10,true
+
+# Ruta 5: Praderas Sombrías (Nv. 24-28)
+RUT05,Ruta 5,Houndour,24,28,35,false
+RUT05,Ruta 5,Poochyena,25,29,30,false
+RUT05,Ruta 5,Mightyena,26,30,25,false
+RUT05,Ruta 5,Houndour_SemiOscuro,27,29,10,true
+
+# Ruta 6: Mar de Veridia (Oeste) (Nv. 30-34)
+RUT06,Ruta 6,Tentacool,30,34,40,false
+RUT06,Ruta 6,Wingull,31,35,30,false
+RUT06,Ruta 6,Pelipper,32,36,20,false
+RUT06,Ruta 6,Tentacool_SemiOscuro,33,35,10,true
+
+# Ruta 7: Estribaciones de Vetro (Nv. 36-40)
+RUT07,Ruta 7,Geodude,36,40,35,false
+RUT07,Ruta 7,Rhyhorn,37,41,30,false
+RUT07,Ruta 7,Onix,38,42,25,false
+RUT07,Ruta 7,Geodude_SemiOscuro,39,41,10,true
+
+# Ruta 8: Ascenso a la Cueva (Nv. 42-46)
+RUT08,Ruta 8,Zubat,42,46,35,false
+RUT08,Ruta 8,Golbat,43,47,30,false
+RUT08,Ruta 8,Noctowl,44,48,25,false
+RUT08,Ruta 8,Zubat_SemiOscuro,45,47,10,true
+
+# Ruta 9: Camino al Ocaso (Nv. 48-52)
+RUT09,Ruta 9,Snorunt,48,52,35,false
+RUT09,Ruta 9,Sneasel,49,53,30,false
+RUT09,Ruta 9,Delibird,50,54,25,false
+RUT09,Ruta 9,Snorunt_SemiOscuro,51,53,10,true

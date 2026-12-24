@@ -1,0 +1,29 @@
+# Semi-Oscuro Encounter Tables for Zonas de Rencor
+# Format: ZoneID,Pokemon,SpawnRate%
+# Each Semi-Oscuro encounter replaces a normal wild encounter
+
+ZR01,Drowzee,5
+ZR01,Gastly,3
+ZR01,Murkrow,2
+
+ZR02,Misdreavus,4
+ZR02,Shuppet,3
+ZR02,Duskull,3
+
+ZR03,Elekid,3
+ZR03,Electabuzz,2
+ZR03,Magnemite,3
+
+ZR04,Larvitar,4
+ZR04,Pupitar,3
+ZR04,Onix,3
+
+ZR05,Togepi,2
+ZR05,Togetic,2
+ZR05,Chansey,4
+
+ZR06,Sableye,3
+ZR06,Mawile,2
+
+ZR07,Frillish,3
+ZR07,Jellicent,2
