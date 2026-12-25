@@ -10,6 +10,6 @@ ME04,Mega-Flygon,Flygon,Dragón/Tierra,Textura Escamosa,Flygonita
 ME05,Mega-Milotic,Milotic,Agua/Luz,Escamas Multicolor,Milotica
 ME06,Mega-Claydol,Claydol,Tierra/Estelar,Levitación,Claydolita
 ME07,Mega-Chimecho,Chimecho,Psíquico/Luz,Levitación,Chimechonita
-ME08,Mega-Banette,Banette,Fantasma/Oscuro,Insomnio,Banettita
-ME09,Mega-Absol,Absol,Siniestro/Luz,Presión,Absolita
-ME10,Mega-Mawile,Mawile,Acero/Cristal,Hipercortador,Mawilita
+ME08,Mega-Shiftry,Shiftry,Planta/Oscuro,Clorofila,Shiftrynita
+ME09,Mega-Crawdaunt,Crawdaunt,Agua/Siniestro,Tormenta,Crawdaunita
+ME10,Mega-Torkoal,Torkoal,Fuego/Oscuro,Ojo Seco,Torkoalita
