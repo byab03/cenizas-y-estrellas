@@ -1,0 +1,13 @@
+# Habilidades nuevas para Cenizas y Estrellas
+# Format: ID,Name,Type,Category,Power,Accuracy,PP
+
+HB01,Lluma Sagrada,Luz,Especial,90,100,15
+HB02,Eco Espectral,Espectral,Especial,85,100,15
+HB03,Ojo de Cristal,Cristal,Físico,80,100,20
+HB04,Lluvia de Estrellas,Estelar,Especial,95,100,10
+HB05,Garrote Oscuro,Oscuro,Físico,85,100,15
+HB06,Resplandor Verdadero,Luz,Estado,0,100,10
+HB07,Sombra de Memoria,Espectral,Estado,0,90,15
+HB08,Estructura de Cristal,Cristal,Estado,0,100,15
+HB09,Caída de Meteorito,Estelar,Físico,120,90,5
+HB10,Profundidad del Vacío,Oscuro,Especial,100,100,10

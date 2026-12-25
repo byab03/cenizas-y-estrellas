@@ -1,0 +1,14 @@
+# Post-juego - Cenizas y Estrellas (Fase 7 del GDD)
+# Format: ID,Name,Type,Requirement
+
+POST01,Montañas del Norte,Montaña,Completar Acto I
+POST02,Torre del Silencio,Torre,Completar Acto I
+POST03,Fosa Abisal,Fosa,Completar Acto I
+POST04,Volcán Primordial,Volcán,Completar Acto I
+POST05,Templo del Hielo Eterno,Cueva,Completar Acto I
+POST06,Isla Remota,Isla,Completar Acto I
+POST07,Valle de los Ecos,Valle,Completar Acto I
+POST08,Jardín de las Lágrimas,Jardín,Completar Acto I
+POST09,Cavernas de Cristal Líquido,Cueva,Completar Acto I
+POST10,Plano de los Sueños,Dimensión,Derrotar guardianes de post-juego
+POST11,Vacío Primigenio,Dimensión,Derrotar guardianes de post-juego

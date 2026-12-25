@@ -1,0 +1,21 @@
+# Música de Cenizas y Estrellas
+# Format: ID,Name,Type,Location
+
+MUS01,Pueblo Ámbar - Amanecer,pueblo,Pueblo Ámbar
+MUS02,Ruta 1 - Senderos de Ámbar,ruta,Ruta 1
+MUS03,Bosque Espina - Susurros,ruta,Bosque Espina
+MUS04,Ciudad Leteo - Biblioteca,ciudad,Ciudad Leteo
+MUS05,Cueva del Origen - Cristales,cueva,Cueva del Origen
+MUS06,Draugr Rey - Batalla,jefe,Sótano de la Liga
+MUS07,Vesper - Meseta del Ocaso,jefe,Meseta del Ocaso
+MUS08,Aldea Ocrida - Niebla,pueblo,Aldea Ocrida
+MUS09,Puerto Argento - Muelle,pueblo,Puerto Argento
+MUS10,Pueblo Vetro - Minería,pueblo,Pueblo Vetro
+MUS11,Ciudad Nepente - Orfanato,ciudad,Ciudad Nepente
+MUS12,Mansión Abandonada - Fantasmas,cueva,Mansión Abandonada
+MUS13,Faro de Villa Alba - Guía,pueblo,Villa Alba
+MUS14,Mina de Vetro - Profundidad,cueva,Mina de Vetro
+MUS15,Ruta 5 - Praderas Sombrías,ruta,Ruta 5
+MUS16,Ruta 9 - Camino al Ocaso,ruta,Ruta 9
+MUS17,Música de Créditos,credits,Créditos
+MUS18,Menú Principal,menu,Menú

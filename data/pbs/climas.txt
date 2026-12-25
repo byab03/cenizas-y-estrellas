@@ -1,0 +1,7 @@
+# Climas nuevos para Veridia
+# Format: ClimateID,Name,Type,Effect
+
+CL01,Niebla Abisal,niebla,Reduce precisión un 20% y aumenta evasión un 10%
+CL02,Tormenta Sombría,tormenta,Daño tipo Oscuro cada turno y reduce velocidad un 15%
+CL03,Nieve Eterna,nieve,Daño tipo Hielo cada turno y congela movimientos de Fuego
+CL04,Soleado Crepuscular,soleado_extremo,Potencia movimientos Fuego ×1.5 y reduce precisión de Agua un 25%

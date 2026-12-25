@@ -1,0 +1,42 @@
+# Mapas y rutas completas de Veridia
+# Format: ID,Name,Type,Connections
+
+MAP01,Pueblo Ámbar,Inicio,RUT01
+MAP02,Ruta 1: Senderos de Ámbar,Ruta,MAP01,MAP03
+MAP03,Villa Alborada,Pueblo,MAP02,BOS01
+MAP04,Bosque Espina,Bosque,MAP03,ZR01
+MAP05,Ruta 2: Riberas del Leteo,Ruta,MAP03,MAP06
+MAP06,Ciudad Leteo,Ciudad,MAP05,MAP07
+MAP07,Ruta 3: Caminos del Norte,Ruta,MAP06,MAP08
+MAP08,Aldea Ocrida,Pueblo,MAP07,MAP09
+MAP09,Mansión Abandonada,Mansión,MAP08,ZR02
+MAP10,Ruta 4: Camino del Faro,Ruta,MAP06,MAP11
+MAP11,Villa Alba,Pueblo,MAP10,ZR03
+MAP12,Faro de Villa Alba,Faro,MAP11,ZR03
+MAP13,Ruta 6: Mar de Veridia,Ruta,MAP11,MAP14
+MAP14,Puerto Argento,Puerto,MAP13,ZR05
+MAP15,Muelle Viejo,Muelle,MAP14,ZR05
+MAP16,Ruta 7: Estribaciones de Vetro,Ruta,MAP14,MAP17
+MAP17,Pueblo Vetro,Pueblo,MAP16,MAP18
+MAP18,Mina de Vetro,Mina,MAP17,ZR04
+MAP19,Ruta 5: Praderas Sombrías,Ruta,MAP06,MAP20
+MAP20,Ciudad Nepente,Ciudad,MAP19,MAP21
+MAP21,Orfanato Nepente,Edificio,MAP20,ZR05
+MAP22,Ruta 8: Ascenso a la Cueva,Ruta,MAP20,MAP23
+MAP23,Cueva del Origen,Cueva,MAP22,CUE01
+MAP24,Cueva del Origen - Nivel 2,Cueva,MAP23,CUE02
+MAP25,Cueva del Origen - Santuario,Santuarios,MAP24,ALT01
+MAP26,Meseta del Ocaso,Meseta,MAP09,ALT01
+MAP27,Castillo Antiguo,Castillo,MAP26,ALT01
+MAP28,Sótano de la Liga,Sótano,MAP27,ZR06
+MAP29,Montañas del Norte,Montaña,MAP26,ZR07
+MAP30,Torre del Silencio,Torre,MAP29,POST01
+MAP31,Fosa Abisal,Fosa,MAP29,ZR07
+MAP32,Volcán Primordial,Volcán,MAP31,POST02
+MAP33,Templo del Hielo Eterno,Cueva,MAP32,POST03
+MAP34,Isla Remota,Isla,MAP31,POST04
+MAP35,Valle de los Ecos,Valle,MAP08,POST05
+MAP36,Jardín de las Lágrimas,Jardín,MAP20,POST06
+MAP37,Cavernas de Cristal Líquido,Cueva,MAP23,POST07
+MAP38,Plano de los Sueños,Dimensión,MAP25,POST08
+MAP39,Vacío Primigenio,Dimensión,MAP31,POST09
