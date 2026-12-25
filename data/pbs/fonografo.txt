@@ -1,0 +1,13 @@
+# Fonógrafo - Reproductor de música en juego
+# Format: ID,Name,Type,UnlockCondition
+
+FON01,Disco Pueblo Ámbar,disco,Desde el inicio
+FON02,Disco Bosque Espina,disco,Derrotar primer Acreedor
+FON03,Disco Ciudad Leteo,disco,Visitar Ciudad Leteo
+MUS04,Disco Cueva del Origen,disco,Entrar a Cueva del Origen
+CAS05,Casete Draugr Rey,casete,Derrotar Draugr Rey
+VIN06,Vinilo Vesper,vinilo,Completar Acto I
+FON07,Disco Montañas del Norte,disco,Desbloquear Post-juego
+FON08,Disco Fosa Abisal,disco,Entrar a Fosa Abisal
+FON09,Casete Post-juego,casete,Completar todas las pruebas de Acreedores
+FON10,Vinilo Créditos,vinilo,Ver créditos del juego

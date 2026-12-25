@@ -1,0 +1,14 @@
+# Megaevoluciones para Cenizas y Estrellas
+# Pokémon SIN Mega Evolución oficial en juegos canon
+# Format: ID,Name,BasePokemon,MegaType,Ability,MegaStone
+
+ME01,Mega-Sentret,Sentret,Normal/Oscuro,Vigía,Sentrenita
+ME02,Mega-Hoothoot,Hoothoot,Normal/Espectral,Insomnio,Hoothootita
+ME03,Mega-Rattata,Rattata,Normal/Oscuro,Huye,Rattatanita
+ME04,Mega-Psyduck,Psyduck,Agua/Oscuro,Torbellino,Psyduckita
+ME05,Mega-Poliwag,Poliwag,Agua/Oscuro,Hidratación,Poliwagita
+ME06,Mega-Magikarp,Magikarp,Agua/Oscuro,Vibración,Magikarpita
+ME07,Mega-Spearow,Spearow,Normal/Oscuro,Tímido,Spearownita
+ME08,Mega-Mankey,Mankey,Lucha/Oscuro,Defiante,Mankeynita
+ME09,Mega-Meowth,Meowth,Normal/Oscuro,Recogida,Meowthnita
+ME10,Mega-Slowpoke,Slowpoke,Agua/Psíquico/Oscuro,Propio Tempo,Slowpokenita
