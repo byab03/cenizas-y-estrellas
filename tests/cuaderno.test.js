@@ -48,7 +48,7 @@ test("Each entry has unlock condition", () => {
   }
 });
 
-test("Quest entries cover all 8 Acreedores + Draugr Rey", () => {
+test("Quest entries cover all 8 Acreedores + Guardián del Vacío", () => {
   const entries = loadCuaderno();
   const quests = entries.filter(e => e.type === "Quest");
   const titles = quests.map(q => q.title);
@@ -60,5 +60,5 @@ test("Quest entries cover all 8 Acreedores + Draugr Rey", () => {
   expect(titles.some(t => t.includes("Goran"))).toBe(true);
   expect(titles.some(t => t.includes("Marina"))).toBe(true);
   expect(titles.some(t => t.includes("Vesper"))).toBe(true);
-  expect(titles.some(t => t.includes("Draugr Rey"))).toBe(true);
+  expect(titles.some(t => t.includes("Guardián del Vacío"))).toBe(true);
 });

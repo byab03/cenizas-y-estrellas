@@ -11,9 +11,9 @@ module MVPIntegration
     "T1"  => { name: "PBS Data - 5 Tipos Nuevos", status: :complete, file: "data/pbs/types.txt" },
     "T2"  => { name: "PBS Data - Semi-Oscuro Encounters & Zonas de Rencor", status: :complete, file: "data/pbs/zonas_rencor.txt" },
     "T3"  => { name: "RGSS - Type Effectiveness Logic", status: :complete, file: "js/plugins/PBTypes_new.rb" },
-    "T4"  => { name: "RGSS - Semi-Oscuro State & Meter", status: :complete, file: "js/plugins/Valholl_SemiOscuro.js" },
-    "T5"  => { name: "RGSS - Purification Process", status: :complete, file: "js/plugins/Valholl_Purificacion.js" },
-    "T6"  => { name: "RGSS - Save/Load Variables", status: :complete, file: "js/plugins/Valholl_SaveLoad.js" },
+    "T4"  => { name: "RGSS - Semi-Oscuro State & Meter", status: :complete, file: "js/plugins/Veridia_SemiOscuro.js" },
+    "T5"  => { name: "RGSS - Purification Process", status: :complete, file: "js/plugins/Veridia_Purificacion.js" },
+    "T6"  => { name: "RGSS - Save/Load Variables", status: :complete, file: "js/plugins/Veridia_SaveLoad.js" },
     "T7"  => { name: "RGSS - Zonas de Rencor Spawn Logic", status: :complete, file: "js/plugins/PBZonasRencor.rb" },
     "T8"  => { name: "RGSS - Menú Semi-Oscuro UI", status: :complete, file: "js/plugins/PBMenuSemiOscuro.rb" },
     "T9"  => { name: "PBS Data - Encuentros de Rutas", status: :complete, file: "data/pbs/encounters_routes.txt" },
@@ -49,9 +49,9 @@ module MVPIntegration
         "PBMenuSemiOscuro.rb",
         "PBCombatBase.rb",
         "PBMakerStudio.rb",
-        "Valholl_SemiOscuro.js",
-        "Valholl_Purificacion.js",
-        "Valholl_SaveLoad.js"
+        "Veridia_SemiOscuro.js",
+        "Veridia_Purificacion.js",
+        "Veridia_SaveLoad.js"
       ]
     }
   end
@@ -59,12 +59,12 @@ module MVPIntegration
   # Instrucciones de integración
   def self.integrationSteps
     [
-      "1. Abrir RPG Maker XP y crear nuevo proyecto 'Valholl'",
+      "1. Abrir RPG Maker XP y crear nuevo proyecto 'Cenizas y Estrellas'",
       "2. Instalar Pokémon Essentials 21.1 en el proyecto",
       "3. Copiar data/pbs/*.txt a la carpeta data/pbs/ del proyecto",
       "4. Copiar js/plugins/*.rb a la carpeta Scripts/ del proyecto",
       "5. En el Editor de RPG Maker XP, abrir el Editor de Scripts",
-      "6. Insertar los scripts en orden: PBTypes_new, PBZonasRencor, PBCombatBase, PBMenuSemiOscuro, PBMakerStudio, Valholl_SemiOscuro, Valholl_Purificacion, Valholl_SaveLoad",
+      "6. Insertar los scripts en orden: PBTypes_new, PBZonasRencor, PBCombatBase, PBMenuSemiOscuro, PBMakerStudio, Veridia_SemiOscuro, Veridia_Purificacion, Veridia_SaveLoad",
       "7. Compilar y probar el juego",
       "8. Verificar que los 5 tipos nuevos aparezcan en el sistema de tipos",
       "9. Verificar que los Pokémon Semi-Oscuros aparezcan en Zonas de Rencor",
