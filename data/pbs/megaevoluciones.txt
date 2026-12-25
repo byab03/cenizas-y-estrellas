@@ -1,6 +1,8 @@
 # Megaevoluciones para Cenizas y Estrellas
 # Pokémon SIN Mega Evolución oficial en juegos canon
 # SOLO ÚLTIMA FASE EVOLUTIVA - no primera ni intermedia etapa
+# NO iniciales
+# Incluye Pokémon de múltiples generaciones (Gen 2 a Gen 8)
 # Format: ID,Name,BasePokemon,MegaType,Ability,MegaStone
 
 ME01,Mega-Chandelure,Chandelure,Fuego/Oscuro,Llama Corporal,Chandelurita
@@ -8,8 +10,8 @@ ME02,Mega-Dusknoir,Dusknoir,Fantasma/Oscuro,Presión,Dusknitorita
 ME03,Mega-Donphan,Donphan,Tierra/Circuito,Armadura,Dophanita
 ME04,Mega-Flygon,Flygon,Dragón/Tierra,Textura Escamosa,Flygonita
 ME05,Mega-Milotic,Milotic,Agua/Luz,Escamas Multicolor,Milotica
-ME06,Mega-Claydol,Claydol,Tierra/Estelar,Levitación,Claydolita
-ME07,Mega-Chimecho,Chimecho,Psíquico/Luz,Levitación,Chimechonita
-ME08,Mega-Shiftry,Shiftry,Planta/Oscuro,Clorofila,Shiftrynita
-ME09,Mega-Crawdaunt,Crawdaunt,Agua/Siniestro,Tormenta,Crawdaunita
-ME10,Mega-Torkoal,Torkoal,Fuego/Oscuro,Ojo Seco,Torkoalita
+ME06,Mega-Hydreigon,Hydreigon,Dragón/Siniestro,Textura Escamosa,Hydreigonita
+ME07,Mega-Volcarona,Volcarona,Bicho/Fuego,Cuerpo Llama,Volcaronita
+ME08,Mega-Goodra,Goodra,Dragón/Luz,Colmillos Afilados,Goodranita
+ME09,Mega-Kommo-o,Kommo-o,Dragón/Lucha,Cuerpo Escamoso,Kommo-o-nita
+ME10,Mega-Corviknight,Corviknight,Volador/Acero,Coraza,Corviknightita
