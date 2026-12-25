@@ -1,5 +1,6 @@
 # Megaevoluciones para Cenizas y Estrellas
-# Pokémon SIN Mega Evolución oficial en juegos canon (semi-legendarios e importantes)
+# Pokémon SIN Mega Evolución oficial en juegos canon
+# SOLO ÚLTIMA FASE EVOLUTIVA - no primera ni intermedia etapa
 # Format: ID,Name,BasePokemon,MegaType,Ability,MegaStone
 
 ME01,Mega-Chandelure,Chandelure,Fuego/Oscuro,Llama Corporal,Chandelurita
