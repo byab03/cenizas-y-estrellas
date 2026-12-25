@@ -11,7 +11,7 @@ CUAD06,Quest,Quinta Prueba - Coralia,Encuentra a Coralia en el Muelle Viejo de P
 CUAD07,Quest,Sexta Prueba - Goran,Derrota a Goran en la Mina de Vetro,Completar Ruta 7 y Mina de Vetro
 CUAD08,Quest,Septima Prueba - Marina,Encuentra a Marina en el Orfanato Nepente,Completar Ruta 8 y Ciudad Nepente
 CUAD09,Quest,Octava Prueba - Vesper,Derrota a Vesper en la Meseta del Ocaso,Completar Ruta 9 y Meseta del Ocaso
-CUAD10,Quest,Draugr Rey,Derrota al Draugr Rey en el Sótano de la Liga,Completar las 8 pruebas de Acreedores
+CUAD10,Quest,Guardián del Vacío,Derrota al Guardián del Vacío Primigenio en el Vacío Primigenio,Completar las 8 pruebas de Acreedores
 
 # Acreedor marks (progresión narrativa)
 MARCA01,Marca,Byron - El Fuerte,Primera marca del Acreedor Byron,Completar CUAD02

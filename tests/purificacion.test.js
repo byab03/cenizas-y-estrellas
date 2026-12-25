@@ -1,4 +1,4 @@
-const Purification = require("../js/plugins/Valholl_Purificacion");
+const Purification = require("../js/plugins/Veridia_Purificacion");
 
 test("Purification getSpecialMove returns correct move for each type", () => {
   const p = new Purification();

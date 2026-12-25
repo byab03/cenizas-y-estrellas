@@ -5,7 +5,7 @@ FON01,Disco Pueblo Ámbar,disco,Desde el inicio
 FON02,Disco Bosque Espina,disco,Derrotar primer Acreedor
 FON03,Disco Ciudad Leteo,disco,Visitar Ciudad Leteo
 MUS04,Disco Cueva del Origen,disco,Entrar a Cueva del Origen
-CAS05,Casete Draugr Rey,casete,Derrotar Draugr Rey
+CAS05,Casete Guardián del Vacío,casete,Derrotar Guardián del Vacío
 VIN06,Vinilo Vesper,vinilo,Completar Acto I
 FON07,Disco Montañas del Norte,disco,Desbloquear Post-juego
 FON08,Disco Fosa Abisal,disco,Entrar a Fosa Abisal

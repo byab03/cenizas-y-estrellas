@@ -1,4 +1,4 @@
-const SaveLoad = require("../js/plugins/Valholl_SaveLoad");
+const SaveLoad = require("../js/plugins/Veridia_SaveLoad");
 
 test("SaveLoad createSave stores player state", () => {
   const sl = new SaveLoad();

@@ -1,4 +1,4 @@
-const SemiOscuro = require("../js/plugins/Valholl_SemiOscuro");
+const SemiOscuro = require("../js/plugins/Veridia_SemiOscuro");
 
 test("Semi-Oscuro getDarkMoves returns 4 moves from pool of 8", () => {
   const so = new SemiOscuro();

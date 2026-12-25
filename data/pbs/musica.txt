@@ -6,7 +6,7 @@ MUS02,Ruta 1 - Senderos de Ámbar,ruta,Ruta 1
 MUS03,Bosque Espina - Susurros,ruta,Bosque Espina
 MUS04,Ciudad Leteo - Biblioteca,ciudad,Ciudad Leteo
 MUS05,Cueva del Origen - Cristales,cueva,Cueva del Origen
-MUS06,Draugr Rey - Batalla,jefe,Sótano de la Liga
+MUS06,Guardián del Vacío - Batalla,jefe,Vacío Primigenio
 MUS07,Vesper - Meseta del Ocaso,jefe,Meseta del Ocaso
 MUS08,Aldea Ocrida - Niebla,pueblo,Aldea Ocrida
 MUS09,Puerto Argento - Muelle,pueblo,Puerto Argento
